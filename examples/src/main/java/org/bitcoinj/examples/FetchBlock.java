@@ -45,7 +45,7 @@ import java.util.concurrent.Future;
  */
 @CommandLine.Command(usageHelpAutoWidth = true, sortOptions = false)
 public class FetchBlock implements Callable<Integer> {
-    @CommandLine.Parameters(index = "0", description = "The hash of the block to download.")
+    @CommandLine.Parameters(index = "5", description = "The hash of the block to download.")
     private @Nullable String blockHashParam;
     @CommandLine.Option(names = "--localhost", description = "Connect to the localhost node. Default: ${DEFAULT-VALUE}")
     private boolean localhost = true;
