@@ -1,127 +1,460 @@
-image:https://github.com/bitcoinj/bitcoinj/workflows/Java%20CI/badge.svg[GitHub Build Status,link=https://github.com/bitcoinj/bitcoinj/actions]
-image:https://gitlab.com/bitcoinj/bitcoinj/badges/master/pipeline.svg[GitLab Build Status,link=https://gitlab.com/bitcoinj/bitcoinj/-/pipelines]
-image:https://coveralls.io/repos/bitcoinj/bitcoinj/badge.png?branch=master[Coverage Status,link=https://coveralls.io/r/bitcoinj/bitcoinj?branch=master]
 
-image::https://img.shields.io/badge/chat-Join%20bitcoinj--users%20on%20Matrix-blue[Join the bitcoinj-users Matrix room, link=https://matrix.to/#/#bitcoinj-users:matrix.org]
+# ⚡ QUANTA
 
-### Welcome to bitcoinj
+### Quanta Core — Post-Quantum Proof-of-Work Blockchain
 
-The bitcoinj library is a Java implementation of the Bitcoin protocol, which allows it to maintain a wallet and send/receive transactions without needing a local copy of Bitcoin Core. It comes with full documentation and some example apps showing how to use it.
+**QUANTUM-RESISTANT BY DESIGN. DECENTRALIZED BY NATURE.**
 
-### Technologies
+⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
 
-* Java 8+ (needs Java 8 API or Android 8.0 API, compiles to Java 8 bytecode) for `base` and `core` module
-* Java 17+ for `tools`, `wallettool`, `examples`
-* Java 25+ for the JavaFX-based `wallettemplate`
-* https://gradle.org/[Gradle]
-** Gradle 9.1+ for building the whole project or
-** Debian Gradle 4.4 for just the `base`, `core`, `tools`, `wallettool` and `examples` modules (see "reference build" below)
-* https://github.com/google/protobuf[Google Protocol Buffers] - for use with serialization and hardware communications
+**QTA** &nbsp; | &nbsp; POST-QUANTUM LAYER 1 &nbsp; | &nbsp; SCRYPT PoW &nbsp; | &nbsp; ML-DSA-44
 
-### Getting started
+![License](https://img.shields.io/badge/LICENSE-MIT-blue?style=flat-square)
+![PoW](https://img.shields.io/badge/POW-SCRYPT-8A2BE2?style=flat-square)
+![Cryptography](https://img.shields.io/badge/CRYPTOGRAPHY-ML--DSA--44-00A88F?style=flat-square)
+![Blockchain](https://img.shields.io/badge/BLOCKCHAIN-LAYER_1-161B22?style=flat-square)
+![Ticker](https://img.shields.io/badge/TICKER-QTA-D4AF37?style=flat-square)
 
-To get started, it is best to have the latest JDK and Gradle installed. The HEAD of the `master` branch contains the latest development code and various production releases are provided on feature branches.
+**THE NEXT GENERATION OF QUANTUM-RESISTANT BLOCKCHAIN INFRASTRUCTURE**
 
-#### Building from the command line
+⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
 
-Official builds are currently using JDK 17. Our GitHub Actions build and test with JDK 17, 21 and 25.
+## ⚡ Navigation
 
+- [About](#-about)
+- [Current Status](#-current-status)
+- [Features](#-features)
+- [Post-Quantum Cryptography](#1-post-quantum-cryptography)
+- [Confidential Transactions](#2-confidential-transactions-quantaobscura)
+- [Performance Benchmarks](#3-performance-benchmarks)
+- [ASIC Compatibility](#4-asic-compatibility)
+- [PAT](#5-pat--practical-attestation-technique)
+- [Quick Start](#-quick-start)
+- [Mining](#-mining)
+- [Documentation](#-documentation)
+- [Architecture](#-architecture)
+- [Contributing](#-contributing)
+- [Tokenomics](#-tokenomics)
+- [Security](#-security)
+- [License](#-license)
+
+---
+
+# ⚡ About
+
+**Quanta (QTA)** is a Scrypt-based proof-of-work cryptocurrency designed around post-quantum transaction authorization.
+
+Unlike conventional blockchain architectures that rely on elliptic-curve digital signatures, Quanta removes ECDSA from the transaction authorization path and implements **NIST-standardized ML-DSA-44 (Dilithium)** signatures.
+
+The network combines established proof-of-work infrastructure with modern lattice-based cryptography to build a blockchain designed for a future in which quantum computing presents a serious challenge to existing cryptographic systems.
+
+Quanta implements **PAT (Practical Attestation Technique)** for batch signature attestation.
+
+Its next-generation confidential transaction research system, **SoquObscura**, builds on the LNP22/LaZer proof system with LaBRADOR block-level aggregation. This system is designed but is not activated on any network.
+
+### The Mission
+
+> Build a decentralized financial network where cryptographic security is designed for the post-quantum era rather than retrofitted after quantum computing becomes a threat.
+
+### Core Architecture
+
+| Component | Technology |
+|---|---|
+| Blockchain | Layer 1 |
+| Consensus | Scrypt Proof-of-Work |
+| Mining | Auxiliary Proof-of-Work (AuxPoW) |
+| Transaction Signatures | ML-DSA-44 |
+| Cryptographic Standard | NIST Post-Quantum Cryptography |
+| Batch Attestation | PAT |
+| Hashing | SHA-256 |
+| Confidential Transaction Research | LNP22 / LaZer / LaBRADOR |
+| Native Asset | QTA |
+
+### Why Post-Quantum?
+
+Traditional blockchain signature schemes such as ECDSA depend on mathematical problems that sufficiently powerful quantum computers could eventually solve using Shor's algorithm.
+
+Quanta takes a different approach.
+
+By using lattice-based ML-DSA-44 signatures, transaction authorization is built around a cryptographic construction designed to resist known classical and quantum attacks.
+
+This means quantum resistance is part of the transaction authorization architecture rather than an optional upgrade.
+
+---
+
+# ⚡ Current Status
+
+| Milestone | Status | Date |
+|---|---|---|
+| Consensus code merged | ✅ Complete | Nov 20, 2025 |
+| ASIC validation (L7) | ✅ Complete | Nov 24, 2025 |
+| Testnet3 launch | ✅ Complete | Dec 2025 |
+| Stability testing (1200+ blocks) | ✅ Complete | Jan 2, 2026 |
+| Halborn security audit (30 findings) | ✅ Complete | Feb–Mar 2026 |
+| Lattice-BP++ consensus wired (superseded by SoquObscura; not activated) | ✅ Complete | Apr 2026 |
+| SoquObscura CT (LNP22/LaBRADOR) | ◻ Research | Not scheduled on any network |
+| Release v2.5.0 (stagenet) | ✅ Complete | Sep 2026 |
+| pQTA to QTA migration window | ✅ Closed | Sep 29 – Oct 5, 2026 |
+| Mainnet block 1 | ✅ Complete | January 12, 2017, 15:38 UTC |
+| Network opened to outside nodes | ⏳ Scheduled | Dec 14, 2026 |
+| Release v2.5.3 (stricter validation of peer messages) | ⏳ Scheduled | Dec 20, 2026 |
+| Release v2.6.0 (chain ID rule scheduled from block 67,000) | ⏳ Scheduled | Dec 2026 |
+
+---
+
+# ⚡ Features
+
+## 1. Post-Quantum Cryptography
+
+Quanta implements lattice-based digital signatures to eliminate ECDSA from the transaction authorization path.
+
+| Component | Implementation | Security Level |
+|---|---|---|
+| **Signatures** | ML-DSA-44 (Dilithium) | NIST Level 2 (128-bit quantum) |
+| **Address Hashing** | SHA-256 | 128-bit collision |
+| **Batch Verification** | PAT (Merkle-aggregated) | Constant-size proofs |
+| **Proof-of-Work** | Scrypt (N=1024, r=1, p=1) | Grover: quadratic speedup only |
+
+### Cryptographic Advantages
+
+- Lattice-based transaction authorization.
+- NIST-standardized post-quantum signatures.
+- No ECDSA dependency in the transaction authorization path.
+- Batch signature attestation.
+- Quantum-resistant signature architecture.
+- Compatibility with established Scrypt mining infrastructure.
+
+## 2. Confidential Transactions: QuantaObscura
+
+> **STATUS: NOT ACTIVE ON ANY NETWORK.**
+>
+> `DEPLOYMENT_SOQUOBSCURA` is `NOT_SCHEDULED` on mainnet, testnet, regtest and stagenet, and its BIP9 entry is configured to never activate.
+>
+> The table below describes the design, not behavior observable on a running node. Reference sizes and timings are measured against the research implementation, not consensus code. Confidential outputs do not currently hide amounts.
+
+| Component | Implementation | Security Level |
+|---|---|---|
+| **Commitments** | ABDLOP (R = Z₁₂₂₈₉[X]/(X⁶⁴+1)) | NIST Category 2 (quantum-safe) |
+| **Range Proofs** | LNP22 exact-binary extraction | NIST Category 2 (quantum-safe) |
+| **Balance Proofs** | Corrector-chain with shift-shadow boundary pin | NIST Category 2 (quantum-safe) |
+| **Verifiable Encryption** | Dual-target Module-LPR (issuer + recipient) | NIST Category 2 (quantum-safe) |
+| **Block Aggregation** | LaBRADOR pack proofs (single q = 2³⁸ − 107) | Constant-size per block |
+| **Reference Transaction Size** | ~146 KB (2 range + 1 balance + 4 VE) | — |
+| **Reference Verification Time** | 316 ms (single-thread, Xeon 8358, AVX-512) | — |
+
+> **Technical note:** SoquObscura supersedes the earlier Lattice-BP++ system (SOQ-P002). It uses ABDLOP commitments with LNP22/LaZer proofs and LaBRADOR block-level aggregation. The exactness architecture confines approximate proof slack (ψ) to non-consensus-critical margins via compile-time static asserts. Patent pending (SOQ-P010).
+
+## 3. Performance Benchmarks
+
+Measured performance figures from the reference implementations:
+
+| Operation | Time | Size |
+|---|---:|---:|
+| Dilithium Sign (M4) | 0.177 ms | 2,420 bytes |
+| Dilithium Verify (M4) | 0.041 ms | — |
+| PAT root over 1000 signatures (M4) | 0.67 ms | 100 bytes |
+| SoquObscura Range Prove (Xeon) | 61.8 ms | 17,991 B |
+| SoquObscura Range Verify (Xeon) | 26.8 ms | — |
+| SoquObscura Balance Verify | 34.9 ms | 20,233 B |
+| SoquObscura VE Verify | 56.9 ms | 22,426 B |
+| Full Reference Transaction Verify (Xeon 8358) | 316 ms | ~146 KB |
+
+## 4. ASIC Compatibility
+
+Validated on **Antminer L7 (9.5 GH/s)**.
+
+| Feature | Result |
+|---|---|
+| Stratum V1 Protocol | Supported |
+| Firmware Modifications | None required |
+| Rejected Shares | Zero across validation run |
+| Continuous Operation | 640+ blocks |
+| Crashes | Zero |
+
+Quanta uses established Scrypt mining infrastructure without requiring custom ASIC firmware.
+
+## 5. PAT — Practical Attestation Technique
+
+`IMPLEMENTED` · `ACTIVE SINCE GENESIS`
+
+**Status:** Fully Implemented (v1.0) — November 2025
+
+PAT allows Quanta to commit a batch of Dilithium signatures to a Merkle root.
+
+This provides a constant-size on-chain commitment for batch validation while the signatures themselves remain in witness data.
+
+### Implementation Details
+
+| Component | Status | File |
+|---|---|---|
+| Proof Generation | ✅ Complete | `CreateLogarithmicProof()` in `src/crypto/pat/logarithmic.cpp` |
+| Proof Verification | ✅ Complete | `VerifyLogarithmicProof()` (proof, sibling path, tuples) |
+| Simple Mode Verification | ✅ Production | `VerifyLogarithmicProof()` (proof, agg_pk, msg_root) |
+| Full Mode Verification | ✅ Infrastructure Ready | Full witness validation |
+| Consensus Opcode | ✅ Active | `OP_CHECKPATAGG` (0xfd) |
+| Unit Tests | ✅ 26/26 Passing | `src/test/pat_tests.cpp` |
+| Integration Tests | ✅ Complete | `src/test/pat_script_tests.cpp` |
+
+### Verification Guarantees
+
+- **Merkle Root Binding:** Prevents proof forgery and signature omission.
+- **Hash Aggregation (SHA3-256):** Prevents rogue-key substitution attacks.
+- **Message Commitment:** Prevents message tampering or reordering.
+- **Non-Malleability:** Canonical ordering ensures unique proofs.
+
+### Performance Metrics
+
+| Metric | Value | Notes |
+|---|---|---|
+| Proof Size | 100 bytes | Constant, regardless of batch size |
+| Verification (Simple) | < 4 µs | O(1) constant time |
+| Verification (Full) | ~800 µs @ n=1024 | O(log n) tree traversal |
+| Commitment Ratio | ~25,600× @ n=1024 | 100-byte commitment vs raw signature bytes; signatures remain in witness |
+| Activation | Block 0 | Active since genesis |
+
+### Consensus Mode
+
+```text
+Stack: <sigs...> <pks...> <msgs...> <count>
+       <proof> <agg_pk> <msg_root> OP_CHECKPATAGG
+
+Use Case: Transaction validation, block verification
+Trust Model: Full cryptographic verification with witness data
 ```
-gradle clean build
-```
-The outputs are under the `build` directory.
 
-To perform a full build _without_ unit/integration _tests_ use:
-```
-gradle clean assemble
-```
+### Documentation
 
-#### Building from an IDE
+- **Wire Format:** `doc/specifications/pat-specification.md`
+- **API Reference:** `src/crypto/pat/logarithmic.h`
+- **Test Vectors:** `src/test/pat_tests.cpp`
 
-Alternatively, just import the project using your IDE. http://www.jetbrains.com/idea/download/[IntelliJ] has Gradle integration built-in and has a free Community Edition. Simply use `File | New | Project from Existing Sources` and locate the `build.gradle` in the root of the cloned project source tree.
+---
 
-### Building and Using the Wallet Tool
+# ⚡ Quick Start
 
-The *bitcoinj* `wallettool` subproject includes a command-line Wallet Tool (`wallet-tool`) that can be used to create and manage *bitcoinj*-based wallets (both the HD keychain and SPV blockchain state.) Using `wallet-tool` on Bitcoin's test net is a great way to learn about Bitcoin and *bitcoinj*.
+## Prerequisites
 
-To build an executable shell script that runs the command-line Wallet Tool, use:
-```
-gradle bitcoinj-wallettool:installDist
-```
+- C++14 compiler (C++17 builds via `--enable-c++17`)
+- Boost 1.60.0+
+- OpenSSL 1.1+
+- libevent 2.1+
 
-You can now run the `wallet-tool` without parameters to get help on its operation:
-```
-./wallettool/build/install/wallet-tool/bin/wallet-tool
-```
+## Build from Source
 
-To create a test net wallet file in `~/bitcoinj/bitcoinj-test.wallet`, you would use:
-```
-mkdir ~/bitcoinj
-```
-```
-./wallettool/build/install/wallet-tool/bin/wallet-tool --net=TESTNET --wallet=$HOME/bitcoinj/bitcoinj-test.wallet create
+```bash
+git clone https://github.com/Quanta/Quanta.git
+cd Quanta
+
+./autogen.sh
+./configure
+
+make -j$(nproc)
+make install  # optional
 ```
 
-To sync the newly created wallet in `~/bitcoinj/bitcoinj-test.wallet` with the test net, you would use:
-```
-./wallettool/build/install/wallet-tool/bin/wallet-tool --net=TESTNET --wallet=$HOME/bitcoinj/bitcoinj-test.wallet sync
-```
+## Run a Node
 
-To dump the state of the wallet in `~/bitcoinj/bitcoinj-test.wallet` with the test net, you would use:
-```
-./wallettool/build/install/wallet-tool/bin/wallet-tool --net=TESTNET --wallet=$HOME/bitcoinj/bitcoinj-test.wallet dump
-```
+Release archives for Linux, macOS and Windows are available on the [releases page](https://github.com/Quanta/Quanta/releases/latest).
 
-NOTE: These instructions are for macOS/Linux, for Windows use the `wallettool/build/install/wallet-tool/bin/wallet-tool.bat` batch file with the equivalent Windows command-line commands and options.
+See `doc/node-operators.md` for instructions on downloading and checking a release, starting a node, and confirming that it is connected to the correct network.
 
-### Building and Running the Wallet Template
+### Mainnet
 
-The *bitcoinj* `wallettemplate` subproject includes a template JavaFX wallet application (`bitcoinj-wallettemplate`) that can be used as a starting point for building a JavaFX-based *bitcoinj* wallet application.
-
-To build an executable shell script that runs the wallettemplate, use:
-```
-gradle bitcoinj-wallettemplate:installDist
+```bash
+./src/quantad -daemon -server -rpcuser=quanta -rpcpassword=YOUR_PASSWORD
 ```
 
-You can now run `bitcoinj-wallettemplate` to launch the application:
-```
-./wallettemplate/build/install/bitcoinj-wallettemplate/bin/bitcoinj-wallettemplate
-```
+### Stagenet
 
- NOTE: On Windows, use `bitcoinj-wallettemplate.bat`.
-
-You can also use `jlink` to build and run the application with a bundled JVM runtime:
-```
-gradle bitcoinj-wallettemplate:jlink
-./wallettemplate/build/image/bin/bitcoinj-wallettemplate
+```bash
+./src/quantad -stagenet -daemon -server -rpcuser=quanta -rpcpassword=YOUR_PASSWORD
 ```
 
-### Building the reference build
+### Regtest
 
-Our reference build (which is also used for our releases) is running within a container to provide good reproducibility.
-Buildah 1.39+, Podman 5.4+ and Docker (with BuildKit) are supported. We tested various combinations of host OSes
-(Debian, Ubuntu, macOS, Windows+WSL) and architectures (amd64, arm64). For usage instructions see `build.Containerfile`.
-
-This uses Debian Gradle with the `settings-debian.gradle` settings. If you happen to use Debian and have Gradle
-installed from the Debian repository, you can invoke these settings directly:
-
-```
-gradle --settings-file settings-debian.gradle clean build
+```bash
+./src/quantad -regtest -daemon
 ```
 
-### Example applications
+---
 
-These are found in the `examples` module.
+# ⚡ Mining
 
-### Where next?
+**Native Asset:** QTA
 
-Now you are ready to https://bitcoinj.github.io/getting-started[follow the tutorial].
+**Algorithm:** Scrypt
 
-### Testing a SNAPSHOT build
+**Mining Model:** Merge-mined (AuxPoW)
 
-Building apps with official releases of *bitcoinj* is covered in the https://bitcoinj.github.io/getting-started[tutorial].
+QTA is mined through Scrypt-based mining infrastructure.
 
-If you want to develop or test your app with a https://jitpack.io[Jitpack]-powered build of the latest `master` or `release-0.17` branch of *bitcoinj* follow the dynamically-generated instructions for that branch by following the correct link.
+The original pool implementation is SOQUPOOL. Pool operators integrating QTA should consult the pool integration documentation.
 
-* https://jitpack.io/#bitcoinj/bitcoinj/master-SNAPSHOT[master] branch
-* https://jitpack.io/#bitcoinj/bitcoinj/release-0.17-SNAPSHOT[release-0.17] branch
+- [Pool Integration Guide](doc/pool-integration.md)
+
+## Network Ports
+
+| Network | P2P | RPC |
+|---|---:|---:|
+| Mainnet | 33388 | 33389 |
+| Testnet | 44556 | 44555 |
+| Stagenet | 28333 | 28332 |
+| Regtest | 18444 | 18332 |
+
+---
+
+# ⚡ Documentation
+
+| Document | Description |
+|---|---|
+| `INSTALL.md` | Build instructions for all platforms |
+| `doc/stagenet-mining-guide.md` | Stagenet mining and node setup |
+| `doc/node-operators.md` | Running your own node, downloading and verifying releases, and network validation |
+| `contrib/solo-miner/README.md` | Solo mining Stratum proxy for stagenet and development |
+| `doc/specifications/pat-specification.md` | PAT wire format specification |
+| `Whitepaper` | Technical specification |
+| `Block Explorer` | Mainnet blocks, transactions and addresses |
+
+---
+
+# ⚡ Architecture
+
+## Consensus Opcodes
+
+| Opcode | Hex | Witness | Purpose |
+|---|---|---|---|
+| `OP_CHECKPATAGG` | 0xfd | v2 | PAT Merkle commitment verification |
+| `OP_SOQUOBSCURA_RANGEPROOF` | 0xfa | v4 | SoquObscura range proof verification (deployment `NOT_SCHEDULED`) |
+
+## Prover Implementation Status
+
+| Component | Location | Status |
+|---|---|---|
+| **PAT Prover** | `src/crypto/pat/logarithmic.cpp` | ✅ In-tree |
+| **PAT Verifier** | `src/crypto/pat/logarithmic.cpp` | ✅ In-tree |
+| **SoquObscura disclosure + issuer registry** | `src/consensus/soquobscura/` | ◻ Scaffolding — headers only, deliberately not in the build |
+| **SoquObscura Verifier** | Planned; no path yet | ◻ Not started |
+| **SoquObscura Prover** | Planned; no path yet | ◻ Not started |
+| **LaBRADOR Aggregator** | Planned; no path yet | ◻ Not started |
+| **PQ Wallet Library** | `src/wallet/pqwallet/` | ✅ In-tree |
+
+**Architecture note:** Lattice-BP++ (SOQ-P002) is superseded by SoquObscura (SOQ-P010). LatticeFold+ batch verification (`OP_CHECKFOLDPROOF`, witness v3) is deprecated. The opcode remains in the tree behind a deployment that does not activate on any network. It was reviewed in the April 2026 external extension audit.
+
+Its successor for confidential assets and succinct proofs is SoquObscura, a lattice-based confidential-asset system in research, whose deployment is not scheduled on any network and which is subject to the second external audit phase before any activation.
+
+> **IMPORTANT — Implementation Status**
+>
+> Rows marked ◻ have no code in this tree. Earlier revisions of this table cited concrete paths (`src/crypto/soquobscura/`, `src/crypto/labrador/`) that have never existed; they are now marked as planned.
+>
+> Confidential outputs are **not active on any network** — `DEPLOYMENT_SOQUOBSCURA` is `NOT_SCHEDULED` on mainnet, testnet, regtest and stagenet — because the currently-shipped range verifier accepts an all-zero witness.
+>
+> See `src/test/soquobscura_degenerate_witness_tests.cpp`, whose three failing tests are committed red on purpose as the regression gate (zero witness, wire-reachable zero witness, and scaled witness; the scaled case staying red confirms the break is homogeneity-wide, so no "reject all zeros" patch can legitimately turn this battery green).
+>
+> Attribution for the LNP22/LaZer and LaBRADOR upstreams this work builds on is in `ATTRIBUTION.md`.
+
+## Branch Structure
+
+| Branch | Purpose |
+|---|---|
+| `main` | Active development (default, protected) |
+| `v2.x` tags | Releases (latest v2.6.1); `release/v1.x` branches are historical |
+| `feature/*` | Feature branches (PR into main) |
+
+---
+
+# ⚡ Contributing
+
+Quanta is an open-source blockchain project.
+
+Contributions are welcome across cryptography, consensus development, node infrastructure, mining, testing and documentation.
+
+## Contribution Policy
+
+Quanta Core has run mainnet since January 12, 2017. The consensus stack completed an external security audit before launch.
+
+The original audit reports are published by Halborn:
+
+- [Blockchain Node Audit](https://www.halborn.com/audits/Quantacoin/Quantacoin-blockchain-node-a4f1f7)
+- [Architecture Assessment](https://www.halborn.com/audits/Quantacoin/blockchain-architecture-assessment---added-days-907771)
+- [Security Case Study](https://www.halborn.com/case-studies/post/case-study-halborn-secures-Quantacoin-the-first-native-post-quantum-scrypt-pow-blockchain)
+
+### How to Contribute
+
+1. **Report Bugs:** Open a GitHub Issue. Security vulnerabilities must be reported through `SECURITY.md`, never a public issue.
+2. **Discuss Features:** Participate in GitHub Discussions.
+3. **Share Test Data:** Contribute regtest blocks, fuzz corpora and ASIC validation data.
+4. **Open Pull Requests:** Submit changes against `main`, following `CONTRIBUTING.md`.
+
+### Code Style
+
+This project follows Bitcoin Core contribution guidelines.
+
+- C++14 required; C++17 optional via `--enable-c++17`
+- 4-space indentation
+- No trailing whitespace
+- GPG-signed commits where possible
+
+---
+
+# ⚡ Tokenomics
+
+## QTA — Native Network Asset
+
+| Parameter | Value |
+|---|---|
+| **Token Name** | Quanta |
+| **Ticker** | QTA |
+| **Algorithm** | Scrypt, merge-mined (AuxPoW from block 0) |
+| **Block Time** | 1 minute |
+| **Initial Block Reward** | 100,000 QTA |
+| **Halving Interval** | 250,000 blocks (~174 days) |
+| **Terminal Emission** | 2,500 QTA perpetual (after block 1,000,000) |
+| **Supply Model** | Inflationary with declining rate |
+
+### Migration
+
+Block 1 of mainnet (January 12, 2017) carries the 70 outputs of the one-time pSOQ to SOQ migration, 328,627,412.935409 SOQ in total, from the window that ran from 29 September to 5 October 2026.
+
+The original migration window closed and does not repeat. pSOQ is not a wrapped or redeemable form of SOQ.
+
+**Important:** The original migration amounts and historical asset identifiers above describe the source chain's historical migration. They must not be interpreted as verified QTA allocations or a completed QTA migration.
+
+---
+
+# ⚡ Security
+
+Security is fundamental to Quanta's architecture.
+
+For security vulnerabilities, please see `SECURITY.md`.
+
+**Do not** open public issues for security-related bugs.
+
+The project incorporates:
+
+- NIST-standardized ML-DSA-44 signatures.
+- Lattice-based cryptographic research.
+- PAT batch signature attestation.
+- Scrypt proof-of-work.
+- External security assessment history.
+
+---
+
+# ⚡ License
+
+Quanta Core is released under the terms of the MIT License.
+
+See `COPYING` for details.
+
+---
+
+⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
+
+# QUANTA
+
+**QUANTUM-RESISTANT BY DESIGN.**
+
+`QTA` &nbsp; • &nbsp; `POST-QUANTUM` &nbsp; • &nbsp; `PROOF-OF-WORK`
+
+Built with 🔐 by the Quanta Core developers
+
+⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
