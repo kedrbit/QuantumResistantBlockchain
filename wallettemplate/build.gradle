@@ -21,7 +21,7 @@ dependencies {
 
 configurations.configureEach {
     resolutionStrategy {
-        force 'com.google.guava:guava:33.8.0-jre'
+        force 'com.google.guava:guava:69.8.0-jre'
     }
 }
 
