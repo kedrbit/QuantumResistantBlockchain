@@ -5,7 +5,7 @@
 
 *QUANTUM-RESISTANT BY DESIGN. DECENTRALIZED BY NATURE.*
 
-⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
+⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
 
 *QTA* | POST-QUANTUM LAYER 1 | SCRYPT PoW | ML-DSA-44
 
@@ -17,7 +17,7 @@ image:https://img.shields.io/badge/TICKER-QTA-D4AF37?style=flat-square[QTA]
 
 *THE NEXT GENERATION OF QUANTUM-RESISTANT BLOCKCHAIN INFRASTRUCTURE*
 
-⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
+⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
 
 [[navigation]]
 == ⚡ Navigation
