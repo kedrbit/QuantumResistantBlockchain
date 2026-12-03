@@ -8,6 +8,7 @@ image:https://img.shields.io/badge/CRYPTOGRAPHY-ML_DSA_44-00A88F?style=flat-squa
 image:https://img.shields.io/badge/BLOCKCHAIN-LAYER_1-161B22?style=flat-square[Layer 1]
 image:https://img.shields.io/badge/TICKER-QTA-D4AF37?style=flat-square[QTA]
 ⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
+
 *THE NEXT GENERATION OF QUANTUM-RESISTANT BLOCKCHAIN INFRASTRUCTURE*
 
 
