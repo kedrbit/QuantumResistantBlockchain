@@ -17,7 +17,6 @@ image:https://img.shields.io/badge/TICKER-QTA-D4AF37?style=flat-square[QTA]
 
 *THE NEXT GENERATION OF QUANTUM-RESISTANT BLOCKCHAIN INFRASTRUCTURE*
 
-⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
 
 [[navigation]]
 == ⚡ Navigation
