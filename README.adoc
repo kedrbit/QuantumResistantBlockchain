@@ -2,19 +2,12 @@
 
 
 == Quanta Core — Post-Quantum Proof-of-Work Blockchain
-
-*QUANTUM-RESISTANT BY DESIGN. DECENTRALIZED BY NATURE.*
-
-⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
-
-*QTA* | POST-QUANTUM LAYER 1 | SCRYPT PoW | ML-DSA-44
-
 image:https://img.shields.io/badge/LICENSE-MIT-blue?style=flat-square[MIT License]
 image:https://img.shields.io/badge/POW-SCRYPT-8A2BE2?style=flat-square[Scrypt PoW]
 image:https://img.shields.io/badge/CRYPTOGRAPHY-ML_DSA_44-00A88F?style=flat-square[ML-DSA-44]
 image:https://img.shields.io/badge/BLOCKCHAIN-LAYER_1-161B22?style=flat-square[Layer 1]
 image:https://img.shields.io/badge/TICKER-QTA-D4AF37?style=flat-square[QTA]
-
+⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
 *THE NEXT GENERATION OF QUANTUM-RESISTANT BLOCKCHAIN INFRASTRUCTURE*
 
 
